@@ -1,0 +1,43 @@
+name: Amazon Ads CSV checks
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Test team tooling and CSV analysis
+        run: node --test scripts/*.test.cjs ads-mvp/test/*.test.cjs
+      - name: Run synthetic report
+        run: node ads-mvp/src/cli.cjs ads-mvp/examples/demo.csv
+
+  workbench:
+    runs-on: windows-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Build Windows workbench and verify its twelve launch targets
+        shell: pwsh
+        run: |
+          node profit-agent/cli.cjs "profit-agent/input.example.json" "outputs/ci-profit.html"
+          if ($LASTEXITCODE -ne 0) { throw "Synthetic profit report failed" }
+          New-Item -ItemType Directory -Force "outputs/单品利润" | Out-Null
+          Copy-Item outputs/ci-profit.html "outputs/单品利润/美国站单品利润.html"
+          $exe = & ./desktop/Build-Workbench.ps1
+          $log = Join-Path $env:RUNNER_TEMP 'agent-workbench-launchers.txt'
+          $process = Start-Process -FilePath $exe -ArgumentList ('--verify-launchers "' + $log + '"') -Wait -PassThru -WindowStyle Hidden
+          if ($process.ExitCode -ne 0) { throw "Launch verification failed with exit code $($process.ExitCode)" }
+          if ((Get-Content -LiteralPath $log).Count -ne 12) { throw 'Expected twelve workbench launch targets' }

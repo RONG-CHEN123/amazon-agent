@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "sampleOnly": true,
+  "role": "amazon_us_tester",
+  "task": {
+    "id": null,
+    "goal": null,
+    "executionAuthorization": { "status": "pending", "scope": null, "source": null },
+    "targetProject": { "path": null, "branch": null, "source": null },
+    "productionActionsAuthorized": false
+  },
+  "handoffFromDeveloper": {
+    "reportPath": null,
+    "version": { "commit": null, "sha256ByFile": {} },
+    "changedFiles": [],
+    "startCommand": null,
+    "testCommands": [],
+    "testDataKind": "synthetic",
+    "isolatedDataPath": null,
+    "acceptanceCaseIds": [],
+    "knownRisks": [],
+    "unverifiedAreas": [],
+    "evidence": []
+  },
+  "acceptanceCases": [
+    { "id": "AC001", "requirement": null, "preconditions": [], "steps": [], "expected": null, "status": "pending", "source": null }
+  ],
+  "allowedTestFiles": [],
+  "verificationLayers": ["static_review", "automated_tests", "build", "browser_observation", "real_api", "physical_device"],
+  "regressionScope": [],
+  "outputDirectory": null
+}

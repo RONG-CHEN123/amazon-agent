@@ -1,0 +1,31 @@
+{
+  "marketplace": "US",
+  "currency": "USD",
+  "catalogConfirmed": true,
+  "catalogSource": "合成样例 · 2026-01-01 · 在售商品报告",
+  "offers": [
+    {"sku": "DEMO-A", "name": "示例 A", "price": 19.99, "fulfillment": "FBA"},
+    {"sku": "DEMO-B", "name": "示例 B", "price": 8.99, "fulfillment": "FBA"}
+  ],
+  "fees": [
+    {"sku": "DEMO-A", "atPrice": 19.99, "fulfillment": "FBA", "currency": "USD", "total": 6, "source": "合成 FBA 费用预览"},
+    {"sku": "DEMO-B", "atPrice": 8.99, "fulfillment": "FBA", "currency": "USD", "total": 5, "source": "合成 FBA 费用预览"}
+  ],
+  "costs": [
+    {"sku": "DEMO-A", "batchId": "DEMO-001", "purchase": {"amount": 21, "currency": "CNY", "cnyPerUsd": 7, "fxSource": "合成汇率", "source": "合成采购单"}},
+    {"sku": "DEMO-B", "batchId": "DEMO-001", "purchase": {"amount": 5, "currency": "USD", "source": "合成采购单"}}
+  ],
+  "batches": [
+    {
+      "id": "DEMO-001",
+      "date": "2026-01-01",
+      "basis": "kg",
+      "source": "合成发货表",
+      "paid": {"amount": 20, "currency": "USD", "source": "合成结算单"},
+      "items": [
+        {"line": "1", "sku": "DEMO-A", "name": "示例 A", "units": 10, "kgPerUnit": 0.1},
+        {"line": "2", "sku": "DEMO-B", "name": "示例 B", "units": 20, "kgPerUnit": 0.15}
+      ]
+    }
+  ]
+}

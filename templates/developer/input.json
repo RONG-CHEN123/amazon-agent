@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "sampleOnly": true,
+  "role": "amazon_us_developer",
+  "task": {
+    "id": null,
+    "goal": null,
+    "requestedBehavior": null,
+    "executionAuthorization": { "status": "pending", "scope": null, "source": null },
+    "targetProject": { "path": null, "branch": null, "baselineCommitOrSha256": null, "source": null },
+    "allowedFiles": [],
+    "preserveUserChanges": true,
+    "productionActionsAuthorized": false
+  },
+  "inputs": [],
+  "environment": { "platform": null, "runtime": null, "dependencyManifest": null, "startCommand": null, "testCommands": [], "isolatedDataPath": null },
+  "acceptanceCases": [
+    { "id": "AC001", "requirement": null, "preconditions": [], "steps": [], "expected": null, "status": "pending", "source": null }
+  ],
+  "handoffToTester": {
+    "version": { "commit": null, "sha256ByFile": {} },
+    "changedFiles": [],
+    "startCommand": null,
+    "testCommands": [],
+    "testDataKind": "synthetic",
+    "isolatedDataPath": null,
+    "acceptanceCaseIds": [],
+    "knownRisks": [],
+    "unverifiedAreas": [],
+    "evidence": []
+  },
+  "outputDirectory": null
+}

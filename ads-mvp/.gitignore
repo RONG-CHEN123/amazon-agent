@@ -1,0 +1,14 @@
+# 本地输入与分析结果
+*.csv
+!examples/demo.csv
+*.tsv
+*.xls*
+data/
+reports/
+.env
+.env.*
+*.pem
+*.key
+*.log
+node_modules/
+config/*.local.json

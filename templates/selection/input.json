@@ -1,0 +1,92 @@
+{
+  "template_version": "1.1.0",
+  "data_kind": "synthetic_template_to_be_filled",
+  "warning": "这是合成结构示例，不代表用户商品或市场事实。null表示未知，0仅用于有证据的真实零值。",
+  "task": {
+    "marketplace": "US",
+    "currency": "USD",
+    "category": null,
+    "buyer_scenario": null,
+    "budget_usd": null,
+    "budget_includes": [],
+    "target_price_usd": null,
+    "fulfillment": null,
+    "size_weight_limits": null,
+    "target_contribution_margin": null,
+    "excluded_products": []
+  },
+  "candidate": {
+    "name": null,
+    "asin": null,
+    "sku": null,
+    "confirmed_attributes": [],
+    "unconfirmed_attributes": []
+  },
+  "market_evidence": {
+    "evidence_levels": ["verified_observation", "derived_estimate", "hypothesis", "pending"],
+    "demand": [
+      {
+        "claim": null,
+        "source_url": null,
+        "source_published_at": null,
+        "observed_at": null,
+        "period_and_scope": null,
+        "evidence_level": "pending",
+        "method_and_limitations": null
+      }
+    ],
+    "competition": [
+      {
+        "competitor_asin": null,
+        "claim": null,
+        "source_url": null,
+        "source_published_at": null,
+        "observed_at": null,
+        "period_and_scope": null,
+        "evidence_level": "pending",
+        "method_and_limitations": null
+      }
+    ]
+  },
+  "competitor_deep_dive": {
+    "requested_stage": null,
+    "stage_values": ["screening", "deep_dive"],
+    "candidate_or_asin": null,
+    "comparison_scope": null,
+    "competitors": [],
+    "evidence_inputs": [],
+    "sample_scope": null,
+    "stage_note": "品类初筛后针对值得继续核查的候选启用，也可直接深挖用户指定的具体商品。记录同站点竞品ASIN、变体、用途、价位，及所提供的评论、页面、样品或获授权的退货资料。没有资料时保留待验证问题。"
+  },
+  "own_store_context": {
+    "use_store_connection": false,
+    "selected_skus": [],
+    "connection_checked_at": null,
+    "snapshot_as_of": null,
+    "last_sync_at": null,
+    "time_zone": null,
+    "partial": null,
+    "purpose": "仅作自有店铺销售、库存与补货背景，不能代替全美国市场需求或竞争证据。"
+  },
+  "unit_economics": {
+    "basis": "每售出一件，USD；成本分类必须互斥，注明包含范围，防止落地成本重复计入物流。",
+    "selling_price": {"amount": null, "status": "unknown", "source": null, "as_of": null},
+    "procurement_cost": {"amount": null, "status": "unknown", "source": null, "as_of": null},
+    "inbound_freight_and_duty": {"amount": null, "status": "unknown", "source": null, "as_of": null},
+    "referral_fee": {"amount": null, "status": "unknown", "source": null, "as_of": null},
+    "fulfillment_fee": {"amount": null, "status": "unknown", "source": null, "as_of": null},
+    "storage_allocation": {"amount": null, "status": "unknown", "source": null, "as_of": null},
+    "returns_allowance": {"amount": null, "status": "unknown", "source": null, "as_of": null},
+    "advertising_per_sold_unit": {"amount": null, "status": "unknown", "source": null, "as_of": null},
+    "other_variable_cost": {"amount": null, "status": "unknown", "source": null, "as_of": null},
+    "status_values": ["known", "estimated", "unknown", "not_applicable_with_reason"],
+    "unknown_handling": "任何必要费用未知时不输出完整单件利润或确定性利润率。估算只做显式场景，列假设、范围和依据；已知项小计不叫完整利润。",
+    "excluded_fixed_costs_and_taxes": null
+  },
+  "risk_checks": {
+    "intellectual_property": "pending",
+    "category_and_certification": "pending",
+    "seasonality": "pending",
+    "restrictions_and_evidence": []
+  }
+}

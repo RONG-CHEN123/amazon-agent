@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "sampleOnly": true,
+  "templateNotice": "待填写模板；不对应任何真实产品。空白、未核实事实及缺少类目规则时不能判定通过，也不能发布。不要用示例或图片猜测补齐属性。",
+  "marketplace": "US",
+  "facts": [
+    { "id": "F001", "attribute": "brand", "value": null, "status": "unverified", "source": null },
+    { "id": "F002", "attribute": "category", "value": null, "status": "unverified", "source": null },
+    { "id": "F003", "attribute": "material", "value": null, "status": "unverified", "source": null },
+    { "id": "F004", "attribute": "dimensions", "value": null, "status": "unverified", "source": null },
+    { "id": "F005", "attribute": "color", "value": null, "status": "unverified", "source": null },
+    { "id": "F006", "attribute": "pack_quantity", "value": null, "status": "unverified", "source": null },
+    { "id": "F007", "attribute": "intended_use", "value": null, "status": "unverified", "source": null },
+    { "id": "F008", "attribute": "features", "value": null, "status": "unverified", "source": null },
+    { "id": "F009", "attribute": "package_contents", "value": null, "status": "unverified", "source": null },
+    { "id": "F010", "attribute": "safety_certification", "value": null, "status": "unverified", "source": null }
+  ],
+  "draft": {
+    "title": { "text": "", "factIds": [], "claims": [] },
+    "bullets": [
+      { "text": "", "factIds": [], "claims": [] },
+      { "text": "", "factIds": [], "claims": [] },
+      { "text": "", "factIds": [], "claims": [] },
+      { "text": "", "factIds": [], "claims": [] },
+      { "text": "", "factIds": [], "claims": [] }
+    ],
+    "searchTerms": { "text": "", "factIds": [], "claims": [] }
+  },
+  "limits": {
+    "title": { "maxCharacters": null, "maxUtf8Bytes": null, "source": null },
+    "bullet": { "maxCharacters": null, "maxUtf8Bytes": null, "source": null },
+    "searchTerms": { "maxCharacters": null, "maxUtf8Bytes": null, "source": null }
+  }
+}
